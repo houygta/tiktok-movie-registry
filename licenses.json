@@ -1,8 +1,19 @@
 {
-  "updated_at": "2026-11-23 17:41:57",
+  "updated_at": "2026-12-01 22:59:13",
   "licenses": {
+    "TKMD-0B0D-3C02-7ED5": {
+      "customer": "houy 1",
+      "app_version": "v1.2.0",
+      "duration": "30 Days",
+      "expires": "2026-12-31",
+      "status": "ACTIVE",
+      "revoked": false,
+      "notice": "",
+      "key": "LIC-TKMD-0B0D-3C02-7ED5-20261231-F5D396C3"
+    },
     "TKMD-4BC2-3AB5-F83A": {
       "customer": "PEN SOKDOM",
+      "app_version": "v1.2.0",
       "duration": "365 Days",
       "expires": "2027-11-23",
       "status": "ACTIVE",
@@ -12,6 +23,7 @@
     },
     "TKMD-65E0-487A-2789": {
       "customer": "houy",
+      "app_version": "v1.2.0",
       "duration": "30 Days",
       "expires": "2026-12-22",
       "status": "ACTIVE",
