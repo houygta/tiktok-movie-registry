@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.2.5",
+  "latest_version": "1.2.6",
   "release_date": "2026-12-08",
-  "changelog": "DH Tool All In One v1.2.5: HongGu H.264 Windows playback & JPEG poster fix, OpenVoice V2 speaker-lock & smooth female voice, WeTV fix, Anti-Copyright Remix.",
-  "download_url_windows": "https://github.com/houygta/tiktok-movie-registry/releases/download/v1.2.5/TikTokMovieDownloader.exe",
-  "download_url_mac": "https://github.com/houygta/tiktok-movie-registry/releases/tag/v1.2.5"
+  "changelog": "DH Tool All In One v1.2.6: Fixed HongGu bvc2 black screen in Windows/VLC & incomplete episode downloads (bundled HongGu v8.5 H.264 engine).",
+  "download_url_windows": "https://github.com/houygta/tiktok-movie-registry/releases/download/v1.2.6/TikTokMovieDownloader.exe",
+  "download_url_mac": "https://github.com/houygta/tiktok-movie-registry/releases/tag/v1.2.6"
 }
