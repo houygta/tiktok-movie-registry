@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-08 13:24:13",
+  "updated_at": "2026-12-08 19:41:39",
   "licenses": {
+    "TKMD-94F9-25AF-BDDC": {
+      "customer": "TKMD-94F9-25AF-BDDC",
+      "app_version": "v1.2.0",
+      "duration": "30 Days",
+      "expires": "2027-01-07",
+      "status": "ACTIVE",
+      "revoked": false,
+      "notice": "",
+      "key": "LIC-TKMD-94F9-25AF-BDDC-20270107-A87815D5"
+    },
     "TKMD-0B0D-3C02-7ED5": {
       "customer": "houy 1",
       "app_version": "v1.2.0",
