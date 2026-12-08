@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.2.8",
+  "latest_version": "1.2.9",
   "release_date": "2026-12-08",
-  "changelog": "DH Tool All In One v1.2.8: Visible version badge on UI, smoother auto-update restart, and live usage analytics.",
-  "download_url_windows": "https://github.com/houygta/tiktok-movie-registry/releases/download/v1.2.8/TikTokMovieDownloader.exe",
-  "download_url_mac": "https://github.com/houygta/tiktok-movie-registry/releases/tag/v1.2.8"
+  "changelog": "DH Tool All In One v1.2.9: Bulletproof Windows Auto-Update, visible UI version badge, and live telemetry.",
+  "download_url_windows": "https://github.com/houygta/tiktok-movie-registry/releases/download/v1.2.9/TikTokMovieDownloader.exe",
+  "download_url_mac": "https://github.com/houygta/tiktok-movie-registry/releases/tag/v1.2.9"
 }
