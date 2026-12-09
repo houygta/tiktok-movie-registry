@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.2.10",
-  "release_date": "2026-12-08",
-  "changelog": "DH Tool All In One v1.2.10: Fixed Stage 7 95% export hang on Windows, bulletproof Auto-Update, and visible UI version badge.",
-  "download_url_windows": "https://github.com/houygta/tiktok-movie-registry/releases/download/v1.2.10/TikTokMovieDownloader.exe",
-  "download_url_mac": "https://github.com/houygta/tiktok-movie-registry/releases/tag/v1.2.10"
+  "latest_version": "1.2.16",
+  "release_date": "2026-12-09",
+  "changelog": "DH Tool All In One v1.2.16: Windows Chrome Router CDP + Paste Cookie, Telegram Admin UI, fast startup.",
+  "download_url_windows": "https://github.com/houygta/HD-Tik-Tok-Moive/releases/download/v1.2.16/TikTokMovieDownloader.exe",
+  "download_url_mac": "https://github.com/houygta/HD-Tik-Tok-Moive/releases/tag/v1.2.16"
 }
