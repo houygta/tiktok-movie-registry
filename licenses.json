@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-08 19:41:39",
+  "updated_at": "2026-12-09 09:14:43",
   "licenses": {
+    "TKMD-0FE4-7F8A-E3CC": {
+      "customer": "TKMD-0FE4-7F8A-E3CC",
+      "app_version": "v1.2.0",
+      "duration": "30 Days",
+      "expires": "2027-01-08",
+      "status": "ACTIVE",
+      "revoked": false,
+      "notice": "",
+      "key": "LIC-TKMD-0FE4-7F8A-E3CC-20270108-7DD79F61"
+    },
     "TKMD-94F9-25AF-BDDC": {
       "customer": "TKMD-94F9-25AF-BDDC",
       "app_version": "v1.2.0",
